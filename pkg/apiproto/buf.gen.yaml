@@ -1,0 +1,14 @@
+version: v2
+plugins:
+  - remote: buf.build/protocolbuffers/go
+    out: pkg/apiproto
+    opt: paths=source_relative
+  - remote: buf.build/grpc/go
+    out: pkg/apiproto
+    opt: paths=source_relative
+  - remote: buf.build/protocolbuffers/ts
+    out: pkg/apiproto/ts
+  - remote: buf.build/protocolbuffers/python
+    out: pkg/apiproto/py
+  - remote: buf.build/grpc/python
+    out: pkg/apiproto/py
